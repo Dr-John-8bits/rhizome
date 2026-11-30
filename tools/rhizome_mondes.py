@@ -148,8 +148,10 @@ MONDES=[
  # close the filters and move the voices across.
  dict(name='SLOW TIDES',family=3,tempo=58,root='F',scale='MIXOLYDIAN',macro=[500,60,460,340],form=(900,3,3),
   echo='1/8 .',delay_fb=400,fx=500,room=740,diffusion=800,grain=(750,450,350),
-  tracks=[('Low Strings',41,2,16,dict(level=380,send=100,room=200)),('Warm Strings',65,3,16,dict(level=210,attack=500,room=450,send=250)),
-   ('Moon Tone',60,3,16,dict(level=210,echo=300,room=450,send=280)),('DX Soundtrack',72,2,16,dict(level=200,echo=350,room=500,send=280)),
+  # Slow Earth and Slow Glass (30 November 2026): with STRING MACHINE and SIX-OP, all five voices back after the calm
+  # took the FM-1 to 91-99 % (measured on the device; the 40 s measures never left the calm). Now 81 % at most, no dropouts.
+  tracks=[('Slow Earth',41,2,16,dict(level=560,send=100,room=200)),('Warm Strings',65,3,16,dict(level=300,attack=500,room=450,send=250)),
+   ('Moon Tone',60,3,16,dict(level=210,echo=300,room=450,send=280)),('Slow Glass',72,2,16,dict(level=300,echo=350,room=500,send=280)),
    ('Cloud Reed',53,2,16,dict(level=200,attack=400,room=450,send=250)),REST],
   orbits={0:body(2,128,ecc=200),1:body(3,64,ecc=350,phase=4),2:body(3,96,ecc=500,phase=10),3:body(2,48,ecc=600,phase=18),4:body(2,112,ecc=250,phase=14)},
   lfo={(1,0):('8 BARS','SINE','CUTOFF',500),(2,0):('4 BARS','TRIANGLE','PAN',600),(3,0):('FREE SLOW','SINE','ROOM SEND',500),(4,0):('8 BARS','SMOOTH','TONE',400)},

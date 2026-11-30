@@ -267,7 +267,7 @@ Chaque Monde joue **quatre voix au plus**, et ceux des familles ECHO, VOICE, RAG
 | Monde | Gamme · tempo | Ce qu'on entend |
 |---|---|---|
 | 13 TRAPPIST DUST | E HIRAJOSHI · 66 | La chaîne résonante de TRAPPIST-1 (2:3:4:6), ses notes tirées par des générateurs qui s'en souviennent (déjà-vu), puis les lâchent peu à peu. |
-| 14 SLOW TIDES | F MIXOLYDIAN · 58 | La forme : calme, montée, sommet, retombée, seize mesures chacun, des pistes qui se taisent et reviennent ; des LFO ouvrent les filtres et déplacent les voix. STRING MACHINE à la basse, SIX-OP FM dans les aigus. |
+| 14 SLOW TIDES | F MIXOLYDIAN · 58 | La forme : calme, montée, sommet, retombée, seize mesures chacun, des pistes qui se taisent et reviennent ; des LFO ouvrent les filtres et déplacent les voix. Une basse ronde, des cordes analogiques, une cloche FM dans les aigus. |
 | 15 LOOPS OF ASH | F MINOR · 60 | Quatre périodes libres, une porte chacune, aux longueurs des boucles de bande de *Music for Airports* (Brian Eno). Quatre voix qui ne retombent jamais ensemble : la musique ne se répète jamais. |
 
 **ECHO, la bande et la HALL.** Trois voix seulement, pour laisser toute la place aux effets.
